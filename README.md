@@ -1065,4 +1065,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/Ailish26/LeetCode/tree/master/1201-ugly-number-iii) |
 <!---LeetCode Topics End-->
 
-[📊 Open my live LeetCode dashboard](https://Ailish7.github.io/Ailish_7/)
+## LeetCode Stats
+
+![LeetCode Stats](https://leetcard.jacoblin.cool/Ailish_7)
