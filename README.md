@@ -869,6 +869,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0218-the-skyline-problem](https://github.com/Ailish26/LeetCode/tree/master/0218-the-skyline-problem) |
+| [0715-range-module](https://github.com/Ailish7/leetcode-solution/tree/master/0715-range-module) |
 | [2080-range-frequency-queries](https://github.com/Ailish7/leetcode-solution/tree/master/2080-range-frequency-queries) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Ailish26/LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 ## Monotonic Stack
@@ -923,6 +924,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0218-the-skyline-problem](https://github.com/Ailish26/LeetCode/tree/master/0218-the-skyline-problem) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Ailish26/LeetCode/tree/master/0352-data-stream-as-disjoint-intervals) |
+| [0715-range-module](https://github.com/Ailish7/leetcode-solution/tree/master/0715-range-module) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Ailish26/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 ## Euclidean Algorithm
 |  |
@@ -993,6 +995,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0295-find-median-from-data-stream](https://github.com/Ailish26/LeetCode/tree/master/0295-find-median-from-data-stream) |
 | [0352-data-stream-as-disjoint-intervals](https://github.com/Ailish26/LeetCode/tree/master/0352-data-stream-as-disjoint-intervals) |
 | [0460-lfu-cache](https://github.com/Ailish26/LeetCode/tree/master/0460-lfu-cache) |
+| [0715-range-module](https://github.com/Ailish7/leetcode-solution/tree/master/0715-range-module) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Ailish26/LeetCode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/Ailish26/LeetCode/tree/master/1357-apply-discount-every-n-orders) |
 | [1476-subrectangle-queries](https://github.com/Ailish7/leetcode-solution/tree/master/1476-subrectangle-queries) |
