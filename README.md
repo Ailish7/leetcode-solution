@@ -1159,6 +1159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Ailish7/leetcode-solution/tree/master/0056-merge-intervals) |
+| [1122-relative-sort-array](https://github.com/Ailish7/leetcode-solution/tree/master/1122-relative-sort-array) |
 ## Minimax
 |  |
 | ------- |
@@ -1167,6 +1168,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0486-predict-the-winner](https://github.com/Ailish7/leetcode-solution/tree/master/0486-predict-the-winner) |
+## Bubble Sort
+|  |
+| ------- |
+| [1122-relative-sort-array](https://github.com/Ailish7/leetcode-solution/tree/master/1122-relative-sort-array) |
 <!---LeetCode Topics End-->
 
 ## LeetCode Stats
