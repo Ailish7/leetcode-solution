@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/Ailish26/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ailish26/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Ailish26/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3996-even-number-of-knight-moves](https://github.com/Ailish7/leetcode-solution/tree/master/3996-even-number-of-knight-moves) |
 | [3998-transform-binary-string-using-subsequence-sort](https://github.com/Ailish7/leetcode-solution/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Hash Table
 |  |
@@ -307,6 +308,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3536-maximum-product-of-two-digits](https://github.com/Ailish26/LeetCode/tree/master/3536-maximum-product-of-two-digits) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/Ailish26/LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ailish26/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3996-even-number-of-knight-moves](https://github.com/Ailish7/leetcode-solution/tree/master/3996-even-number-of-knight-moves) |
 ## String
 |  |
 | ------- |
