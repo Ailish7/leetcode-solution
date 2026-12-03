@@ -1,10 +1,12 @@
 class Solution:
     def maxProfit(self, prices: List[int]) -> int:
-        n = len(prices)
-        if n == 1: return 0
-        b = [-10 ** 9] * n
-        s = [0] * n
-        for i in range(n):
-            s[i] = max(s[i - 1], prices[i] + b[i - 1])
-            b[i] = max(b[i - 1], s[i - 2] - prices[i])
-        return s[-1]
+        buy = float('inf')
+        sell = 0
+        prev_sell = 0
+
+        for price in prices:
+            prev_buy = buy
+            buy = min(buy, price - prev_sell)
+            prev_sell, sell = sell, max(sell, price - prev_buy)
+
+        return sell
