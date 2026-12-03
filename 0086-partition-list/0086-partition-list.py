@@ -4,27 +4,23 @@
 #         self.val = val
 #         self.next = next
 class Solution:
-    def partition(self, head: Optional[ListNode], x: int) -> Optional[ListNode]:
-        if not head:
-            return head
-        
-        dummy = head
-        ps = ListNode(0,dummy)
-        ref = ps
-        while dummy and dummy.val < x:
-            dummy = dummy.next
-            ps = ps.next
-
-        while dummy and dummy.next:
-            curr = dummy.next
-            if dummy.next.val < x:
-                nxt = curr.next
-                dummy.next = nxt
-                curr.next= ps.next
-                ps.next = curr
-                ps = ps.next
-                
+    def partition(self, head: ListNode | None, x: int) -> ListNode | None:
+        line_1 = ListNode(None)
+        ans = line_1
+        line_2 = ListNode(None)
+        CP = line_2
+       
+        while head:
+         
+            if head.val < x:
+                line_1.next = head
+                line_1 = line_1.next
+          
             else:
-                dummy = dummy.next
-
-        return ref.next
+                line_2.next = head
+                line_2 = line_2.next
+            head = head.next
+       
+        line_1.next = CP.next
+        line_2.next = None
+        return ans.next
