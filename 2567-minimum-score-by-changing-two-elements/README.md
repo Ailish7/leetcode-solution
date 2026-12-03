@@ -1,8 +1,8 @@
 <h2><a href="https://leetcode.com/problems/minimum-score-by-changing-two-elements">2706. Minimum Score by Changing Two Elements</a></h2><h3>Medium</h3><hr><p>You are given an integer array <code>nums</code>.</p>
 
 <ul>
-	<li>The <strong>low</strong> score of <code>nums</code> is the <strong>minimum</strong> absolute difference between any two integers.</li>
-	<li>The <strong>high</strong> score of <code>nums</code> is the <strong>maximum</strong> absolute difference between any two integers.</li>
+	<li>The <strong>low</strong> score of <code>nums</code> is the <strong>minimum</strong> absolute difference between elements at two different indices in <code>nums</code>.</li>
+	<li>The <strong>high</strong> score of <code>nums</code> is the <strong>maximum</strong> absolute difference between elements at two different indices in <code>nums</code>.</li>
 	<li>The <strong>score</strong> of <code>nums</code> is the sum of the <strong>high</strong> and <strong>low</strong> scores.</li>
 </ul>
 
