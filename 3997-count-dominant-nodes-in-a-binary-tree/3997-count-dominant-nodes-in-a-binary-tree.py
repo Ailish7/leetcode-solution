@@ -6,16 +6,17 @@
 #         self.right = right
 class Solution:
     def countDominantNodes(self, root: TreeNode | None) -> int:
+        ans = 0
         def dfs(node):
-            if not node:
+            nonlocal ans
+            if node is None:
                 return 0
-
-            m = max(dfs(node.left), dfs(node.right))
-            if node.val >= m:
-                self.t += 1
-
-            return max(m, node.val)
-
-        self.t = 0
+            left = dfs(node.left)
+            right = dfs(node.right)
+            mx = max(node.val,left,right)
+            if node.val == mx:
+                ans+=1
+            return mx
+            
         dfs(root)
-        return self.t
+        return ans
