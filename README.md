@@ -251,6 +251,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ailish26/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Ailish26/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3934-smallest-unique-subarray](https://github.com/Ailish26/LeetCode/tree/master/3934-smallest-unique-subarray) |
+| [3999-minimum-number-of-string-groups-through-transformations](https://github.com/Ailish7/leetcode-solution/tree/master/3999-minimum-number-of-string-groups-through-transformations) |
 ## Math
 |  |
 | ------- |
@@ -376,6 +377,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ailish26/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Ailish26/LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Ailish26/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3999-minimum-number-of-string-groups-through-transformations](https://github.com/Ailish7/leetcode-solution/tree/master/3999-minimum-number-of-string-groups-through-transformations) |
 ## Sliding Window
 |  |
 | ------- |
@@ -453,6 +455,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Ailish26/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ailish26/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ailish26/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3999-minimum-number-of-string-groups-through-transformations](https://github.com/Ailish7/leetcode-solution/tree/master/3999-minimum-number-of-string-groups-through-transformations) |
 ## Dynamic Programming
 |  |
 | ------- |
