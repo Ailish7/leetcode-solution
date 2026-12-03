@@ -734,6 +734,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/Ailish7/leetcode-solution/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
 | [1971-find-if-path-exists-in-graph](https://github.com/Ailish26/LeetCode/tree/master/1971-find-if-path-exists-in-graph) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ailish26/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/Ailish7/leetcode-solution/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Tree
 |  |
 | ------- |
@@ -766,6 +767,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0543-diameter-of-binary-tree](https://github.com/Ailish26/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Ailish7/leetcode-solution/tree/master/0703-kth-largest-element-in-a-stream) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ailish26/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/Ailish7/leetcode-solution/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -826,6 +828,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0226-invert-binary-tree](https://github.com/Ailish26/LeetCode/tree/master/0226-invert-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Ailish26/LeetCode/tree/master/0543-diameter-of-binary-tree) |
 | [0703-kth-largest-element-in-a-stream](https://github.com/Ailish7/leetcode-solution/tree/master/0703-kth-largest-element-in-a-stream) |
+| [3997-count-dominant-nodes-in-a-binary-tree](https://github.com/Ailish7/leetcode-solution/tree/master/3997-count-dominant-nodes-in-a-binary-tree) |
 ## Union-Find
 |  |
 | ------- |
