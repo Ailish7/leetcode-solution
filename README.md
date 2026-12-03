@@ -966,11 +966,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Ailish26/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Ailish26/LeetCode/tree/master/1447-simplified-fractions) |
+| [3312-sorted-gcd-pair-queries](https://github.com/Ailish7/leetcode-solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/Ailish26/LeetCode/tree/master/1201-ugly-number-iii) |
 | [1447-simplified-fractions](https://github.com/Ailish26/LeetCode/tree/master/1447-simplified-fractions) |
+| [3312-sorted-gcd-pair-queries](https://github.com/Ailish7/leetcode-solution/tree/master/3312-sorted-gcd-pair-queries) |
 ## Z Algorithm
 |  |
 | ------- |
