@@ -1180,6 +1180,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1122-relative-sort-array](https://github.com/Ailish7/leetcode-solution/tree/master/1122-relative-sort-array) |
+## Primality Test
+|  |
+| ------- |
+| [0866-prime-palindrome](https://github.com/Ailish7/leetcode-solution/tree/master/0866-prime-palindrome) |
 <!---LeetCode Topics End-->
 
 ## LeetCode Stats
