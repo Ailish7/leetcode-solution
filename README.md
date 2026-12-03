@@ -189,6 +189,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3934-smallest-unique-subarray](https://github.com/Ailish26/LeetCode/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ailish26/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Ailish26/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/Ailish7/leetcode-solution/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Hash Table
 |  |
 | ------- |
@@ -378,6 +379,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3499-maximize-active-section-with-trade-i](https://github.com/Ailish7/leetcode-solution/tree/master/3499-maximize-active-section-with-trade-i) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/Ailish26/LeetCode/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3517-smallest-palindromic-rearrangement-i](https://github.com/Ailish26/LeetCode/tree/master/3517-smallest-palindromic-rearrangement-i) |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/Ailish7/leetcode-solution/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 | [3999-minimum-number-of-string-groups-through-transformations](https://github.com/Ailish7/leetcode-solution/tree/master/3999-minimum-number-of-string-groups-through-transformations) |
 ## Sliding Window
 |  |
@@ -456,6 +458,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/Ailish26/LeetCode/tree/master/0977-squares-of-a-sorted-array) |
 | [1346-check-if-n-and-its-double-exist](https://github.com/Ailish26/LeetCode/tree/master/1346-check-if-n-and-its-double-exist) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Ailish26/LeetCode/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/Ailish7/leetcode-solution/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 | [3999-minimum-number-of-string-groups-through-transformations](https://github.com/Ailish7/leetcode-solution/tree/master/3999-minimum-number-of-string-groups-through-transformations) |
 ## Dynamic Programming
 |  |
@@ -521,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ailish26/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/Ailish26/LeetCode/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/Ailish26/LeetCode/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3998-transform-binary-string-using-subsequence-sort](https://github.com/Ailish7/leetcode-solution/tree/master/3998-transform-binary-string-using-subsequence-sort) |
 ## Trie
 |  |
 | ------- |
