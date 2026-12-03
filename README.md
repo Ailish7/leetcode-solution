@@ -1140,6 +1140,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1032-stream-of-characters](https://github.com/Ailish7/leetcode-solution/tree/master/1032-stream-of-characters) |
+## Quicksort
+|  |
+| ------- |
+| [0056-merge-intervals](https://github.com/Ailish7/leetcode-solution/tree/master/0056-merge-intervals) |
 <!---LeetCode Topics End-->
 
 ## LeetCode Stats
