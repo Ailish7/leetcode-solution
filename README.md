@@ -1147,6 +1147,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Ailish7/leetcode-solution/tree/master/0056-merge-intervals) |
+## Minimax
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Ailish7/leetcode-solution/tree/master/0486-predict-the-winner) |
+## Zero-Sum Game
+|  |
+| ------- |
+| [0486-predict-the-winner](https://github.com/Ailish7/leetcode-solution/tree/master/0486-predict-the-winner) |
 <!---LeetCode Topics End-->
 
 ## LeetCode Stats
