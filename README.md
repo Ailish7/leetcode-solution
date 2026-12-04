@@ -1213,6 +1213,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/Ailish7/leetcode-solution/tree/master/0139-word-break) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/Ailish7/leetcode-solution/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
 
 ## LeetCode Stats
