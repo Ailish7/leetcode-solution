@@ -1188,11 +1188,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Primality Test
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/Ailish7/leetcode-solution/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/Ailish7/leetcode-solution/tree/master/0866-prime-palindrome) |
 ## Manacher
 |  |
 | ------- |
 | [0214-shortest-palindrome](https://github.com/Ailish7/leetcode-solution/tree/master/0214-shortest-palindrome) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ailish7/leetcode-solution/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/Ailish7/leetcode-solution/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
 
 ## LeetCode Stats
