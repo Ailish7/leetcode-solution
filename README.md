@@ -1207,6 +1207,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ailish7/leetcode-solution/tree/master/0169-majority-element) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/Ailish7/leetcode-solution/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->
 
 ## LeetCode Stats
