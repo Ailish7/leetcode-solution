@@ -1172,6 +1172,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/Ailish7/leetcode-solution/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/Ailish7/leetcode-solution/tree/master/0075-sort-colors) |
 | [1122-relative-sort-array](https://github.com/Ailish7/leetcode-solution/tree/master/1122-relative-sort-array) |
 ## Minimax
 |  |
@@ -1184,6 +1185,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Ailish7/leetcode-solution/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/Ailish7/leetcode-solution/tree/master/1051-height-checker) |
 | [1122-relative-sort-array](https://github.com/Ailish7/leetcode-solution/tree/master/1122-relative-sort-array) |
 ## Primality Test
