@@ -1,10 +1,14 @@
 class Solution:
     def reverse(self, x: int) -> int:
-        sign = [1, -1][x < 0]
-        rev, x = 0, abs(x)
-        while x:
-            x, mod = divmod(x, 10)
-            rev = rev * 10 + mod
-            if rev > 2**31 - 1:
+        MAX_INT = 2 ** 31 - 1 # 2,147,483,647
+        MIN_INT = -2 ** 31    #-2,147,483,648
+        reverse = 0
+
+        while x != 0:
+            if reverse > MAX_INT / 10 or reverse < MIN_INT / 10:
                 return 0
-        return sign * rev
+            digit = x % 10 if x > 0 else x % -10
+            reverse = reverse * 10 + digit
+            x = math.trunc(x / 10)
+
+        return reverse
