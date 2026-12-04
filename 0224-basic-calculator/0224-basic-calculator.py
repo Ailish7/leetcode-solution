@@ -1,32 +1,23 @@
 class Solution:
-    def calculate(self, s: str) -> int:
-         stack = []
-         curr_res,curr_num = 0,0
-         sign = 1
-         for i in range(len(s)):
-
-            char = s[i]
-
-            if char.isdigit():
-                curr_num = curr_num*10+int(char)
-
-            elif char == '+' or char == '-':
-                curr_res += curr_num*sign
-                sign = 1 if char == '+' else -1
-                curr_num = 0
-
-            elif char == '(':
-                stack.append((curr_res, sign))
-                curr_res = 0
-                sign = 1
-
-            elif char == ')':
-                curr_res+=sign*curr_num
-                prev, p_sign = stack.pop()
-                curr_res = prev+curr_res*p_sign
-                curr_num = 0
-
-         curr_res += curr_num*sign
-         return curr_res
-
+    def calculate(self, s):
+        def evaluate(i):
+            res, digit, sign = 0, 0, 1
             
+            while i < len(s):
+                if s[i].isdigit():
+                    digit = digit * 10 + int(s[i])
+                elif s[i] in '+-':
+                    res += digit * sign
+                    digit = 0
+                    sign = 1 if s[i] == '+' else -1
+                elif s[i] == '(':
+                    subres, i = evaluate(i+1)
+                    res += sign * subres
+                elif s[i] == ')':
+                    res += digit * sign
+                    return res, i
+                i += 1
+
+            return res + digit * sign
+        
+        return evaluate(0)
