@@ -175,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2097-valid-arrangement-of-pairs](https://github.com/Ailish7/leetcode-solution/tree/master/2097-valid-arrangement-of-pairs) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/Ailish26/LeetCode/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [2256-minimum-average-difference](https://github.com/Ailish7/leetcode-solution/tree/master/2256-minimum-average-difference) |
+| [2301-match-substring-after-replacement](https://github.com/Ailish7/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/Ailish26/LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2574-left-and-right-sum-differences](https://github.com/Ailish26/LeetCode/tree/master/2574-left-and-right-sum-differences) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Ailish26/LeetCode/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1817-finding-the-users-active-minutes](https://github.com/Ailish26/LeetCode/tree/master/1817-finding-the-users-active-minutes) |
 | [2043-simple-bank-system](https://github.com/Ailish7/leetcode-solution/tree/master/2043-simple-bank-system) |
 | [2080-range-frequency-queries](https://github.com/Ailish7/leetcode-solution/tree/master/2080-range-frequency-queries) |
+| [2301-match-substring-after-replacement](https://github.com/Ailish7/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 | [3312-sorted-gcd-pair-queries](https://github.com/Ailish26/LeetCode/tree/master/3312-sorted-gcd-pair-queries) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ailish26/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/Ailish26/LeetCode/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
@@ -378,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1967-number-of-strings-that-appear-as-substrings-in-word](https://github.com/Ailish26/LeetCode/tree/master/1967-number-of-strings-that-appear-as-substrings-in-word) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Ailish7/leetcode-solution/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Ailish26/LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
+| [2301-match-substring-after-replacement](https://github.com/Ailish7/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/Ailish26/LeetCode/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/Ailish26/LeetCode/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/Ailish26/LeetCode/tree/master/3331-find-subtree-sizes-after-changes) |
@@ -909,6 +912,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/Ailish26/LeetCode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0214-shortest-palindrome](https://github.com/Ailish26/LeetCode/tree/master/0214-shortest-palindrome) |
+| [2301-match-substring-after-replacement](https://github.com/Ailish7/leetcode-solution/tree/master/2301-match-substring-after-replacement) |
 ## Hash Function
 |  |
 | ------- |
